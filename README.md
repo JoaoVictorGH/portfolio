@@ -1,6 +1,6 @@
 # 👋 Portfólio — João Victor Hermogenes Fernandes e Silva
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-39ff14?style=flat-square)](https://joaovictorgh.github.io/Portifolio/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-39ff14?style=flat-square)](https://joaovictorgh.github.io/portfolio/)
 [![Languages](https://img.shields.io/badge/i18n-PT%20%7C%20EN%20%7C%20ES-39ff14?style=flat-square)](#)
 
 > Desenvolvedor Full Stack · Uberaba–MG · Disponível para trabalho remoto (nacional e internacional)
